@@ -2,6 +2,8 @@
 
 Automated payment reconciliation workbook built in **Microsoft Excel** to match internal ledger invoices against bank statement transactions, handle split payments and bank fees, and isolate exceptions for review.
 
+![Dashboard](05_Dashboard.png)
+
 ## Key Features
 - **Normalized Key Matching (`Clean_Key` / `Clean_Ref`):** Extracts and standardizes invoice IDs from raw bank references so inconsistent text formats still match accurately.
 - **Split-Payment Aggregation:** Automatically sums multiple bank tranches tied to the same invoice (e.g., `FV-2026-004` / `Delta Studio` with `Tx_Count = 2` and total `600.00`).
